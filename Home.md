@@ -9,3 +9,13 @@ st = Prog::StaticAppNexus.assemble(
   "./deploy.sh",
   "build")
 ```
+
+
+```
+st = Prog::StaticAppNexus.assemble(
+  Project.first.id,
+  "https://github.com/pykello/virtqio/",
+  "main",
+  "./deploy.sh",
+  "build")
+```
